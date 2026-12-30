@@ -19,7 +19,7 @@ pull_request_rules:
       - base=master
       - author=scala-steward
       - "body~=(labels: library-update, semver-minor)|(labels: library-update, semver-patch)|(labels: sbt-plugin-update, semver-minor)|(labels: sbt-plugin-update, semver-patch)|(labels: scalafix-rule-update)|(labels: test-library-update)"
-      - "status-success=build"
+      - "check-success=build"
     actions:
       merge:
         method: squash
